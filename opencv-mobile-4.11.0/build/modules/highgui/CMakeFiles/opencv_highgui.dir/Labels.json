@@ -1,0 +1,138 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/include/opencv2/dnn.hpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/include/opencv2/dnn/dnn.hpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/include/opencv2/highgui.hpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/include/opencv2/highgui/highgui.hpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/exif.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/highgui.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/kanna_rotate.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/videocapture.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/videowriter.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/nms.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/capture_v4l2.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/display_fb.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/modules/highgui/src/writer_http.cpp",
+			"labels" : 
+			[
+				"Main",
+				"opencv_highgui",
+				"Module"
+			]
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/build/cvconfig.h"
+		},
+		{
+			"file" : "/workspace/opencv-mobile-4.11.0/build/opencv2/opencv_modules.hpp"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"Main",
+			"opencv_highgui",
+			"Module"
+		],
+		"name" : "opencv_highgui"
+	}
+}

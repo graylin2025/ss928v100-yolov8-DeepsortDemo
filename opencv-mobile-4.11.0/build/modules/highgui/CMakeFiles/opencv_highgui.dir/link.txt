@@ -1,0 +1,2 @@
+/usr/bin/ar qc ../../lib/libopencv_highgui.a  CMakeFiles/opencv_highgui.dir/src/exif.cpp.o CMakeFiles/opencv_highgui.dir/src/highgui.cpp.o CMakeFiles/opencv_highgui.dir/src/kanna_rotate.cpp.o CMakeFiles/opencv_highgui.dir/src/videocapture.cpp.o CMakeFiles/opencv_highgui.dir/src/videowriter.cpp.o CMakeFiles/opencv_highgui.dir/src/nms.cpp.o CMakeFiles/opencv_highgui.dir/src/capture_v4l2.cpp.o CMakeFiles/opencv_highgui.dir/src/display_fb.cpp.o CMakeFiles/opencv_highgui.dir/src/writer_http.cpp.o
+/usr/bin/ranlib ../../lib/libopencv_highgui.a

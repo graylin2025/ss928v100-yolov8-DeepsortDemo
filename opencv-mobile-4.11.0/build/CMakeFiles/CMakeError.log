@@ -1,0 +1,579 @@
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1: warning: command line option '-Wnon-virtual-dtor' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type  -Wnon-virtual-dtor'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_f9989/fast"
+/usr/bin/make -f CMakeFiles/cmTC_f9989.dir/build.make CMakeFiles/cmTC_f9989.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_f9989.dir/src.c.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Wnon-virtual-dtor -o CMakeFiles/cmTC_f9989.dir/src.c.o   -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c
+cc1: warning: command line option '-Wnon-virtual-dtor' is valid for C++/ObjC++ but not for C
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_f9989
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f9989.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG    CMakeFiles/cmTC_f9989.dir/src.c.o  -o cmTC_f9989 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus: warning: command line option '-Wmissing-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations  -Wmissing-prototypes'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_f76bc/fast"
+/usr/bin/make -f CMakeFiles/cmTC_f76bc.dir/build.make CMakeFiles/cmTC_f76bc.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_f76bc.dir/src.cxx.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -std=c++11 -o CMakeFiles/cmTC_f76bc.dir/src.cxx.o -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus: warning: command line option '-Wmissing-prototypes' is valid for C/ObjC but not for C++
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking CXX executable cmTC_f76bc
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f76bc.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG    CMakeFiles/cmTC_f76bc.dir/src.cxx.o  -o cmTC_f76bc 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C\+\+'
+    Output line: 'cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++'
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations  -Wstrict-prototypes'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_2cd64/fast"
+/usr/bin/make -f CMakeFiles/cmTC_2cd64.dir/build.make CMakeFiles/cmTC_2cd64.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_2cd64.dir/src.cxx.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wstrict-prototypes -std=c++11 -o CMakeFiles/cmTC_2cd64.dir/src.cxx.o -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx
+cc1plus: warning: command line option '-Wstrict-prototypes' is valid for C/ObjC but not for C++
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking CXX executable cmTC_2cd64
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_2cd64.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG    CMakeFiles/cmTC_2cd64.dir/src.cxx.o  -o cmTC_2cd64 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1: warning: command line option '-Wsign-promo' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow  -Wsign-promo'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_33f91/fast"
+/usr/bin/make -f CMakeFiles/cmTC_33f91.dir/build.make CMakeFiles/cmTC_33f91.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_33f91.dir/src.c.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -o CMakeFiles/cmTC_33f91.dir/src.c.o   -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c
+cc1: warning: command line option '-Wsign-promo' is valid for C++/ObjC++ but not for C
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_33f91
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_33f91.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG    CMakeFiles/cmTC_33f91.dir/src.c.o  -o cmTC_33f91 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1: warning: command line option '-Wsuggest-override' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wsuggest-override'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_bfcf9/fast"
+/usr/bin/make -f CMakeFiles/cmTC_bfcf9.dir/build.make CMakeFiles/cmTC_bfcf9.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_bfcf9.dir/src.c.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wsuggest-override -o CMakeFiles/cmTC_bfcf9.dir/src.c.o   -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c
+cc1: warning: command line option '-Wsuggest-override' is valid for C++/ObjC++ but not for C
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_bfcf9
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_bfcf9.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG    CMakeFiles/cmTC_bfcf9.dir/src.c.o  -o cmTC_bfcf9 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1: warning: command line option '-Wno-delete-non-virtual-dtor' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wno-delete-non-virtual-dtor'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_48fbe/fast"
+/usr/bin/make -f CMakeFiles/cmTC_48fbe.dir/build.make CMakeFiles/cmTC_48fbe.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_48fbe.dir/src.c.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-delete-non-virtual-dtor -o CMakeFiles/cmTC_48fbe.dir/src.c.o   -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c
+cc1: warning: command line option '-Wno-delete-non-virtual-dtor' is valid for C++/ObjC++ but not for C
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_48fbe
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_48fbe.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG    CMakeFiles/cmTC_48fbe.dir/src.c.o  -o cmTC_48fbe 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1plus: warning: unrecognized command line option '-Wno-unnamed-type-template-args''
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor  -Wno-unnamed-type-template-args'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_ab7e0/fast"
+/usr/bin/make -f CMakeFiles/cmTC_ab7e0.dir/build.make CMakeFiles/cmTC_ab7e0.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_ab7e0.dir/src.cxx.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Wnon-virtual-dtor -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wundef -Winit-self -Wpointer-arith -Wshadow -Wsign-promo -Wuninitialized -Wsuggest-override -Wno-delete-non-virtual-dtor -Wno-unnamed-type-template-args -std=c++11 -o CMakeFiles/cmTC_ab7e0.dir/src.cxx.o -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1plus: warning: unrecognized command line option '-Wno-unnamed-type-template-args'
+Linking CXX executable cmTC_ab7e0
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ab7e0.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG    CMakeFiles/cmTC_ab7e0.dir/src.cxx.o  -o cmTC_ab7e0 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Build output check failed:
+    Regex: 'unrecognized .*option'
+    Output line: 'cc1: warning: unrecognized command line option '-Wno-unnamed-type-template-args''
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized  -Wno-unnamed-type-template-args'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_c82d0/fast"
+/usr/bin/make -f CMakeFiles/cmTC_c82d0.dir/build.make CMakeFiles/cmTC_c82d0.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_c82d0.dir/src.c.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-unnamed-type-template-args -o CMakeFiles/cmTC_c82d0.dir/src.c.o   -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+cc1: warning: unrecognized command line option '-Wno-unnamed-type-template-args'
+Linking C executable cmTC_c82d0
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c82d0.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG    CMakeFiles/cmTC_c82d0.dir/src.c.o  -o cmTC_c82d0 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse.cpp'
+    check option: ''
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_048a8/fast"
+/usr/bin/make -f CMakeFiles/cmTC_048a8.dir/build.make CMakeFiles/cmTC_048a8.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_048a8.dir/cpu_sse.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -std=c++11 -o CMakeFiles/cmTC_048a8.dir/cpu_sse.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse.cpp
+/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse.cpp:1:10: fatal error: xmmintrin.h: No such file or directory
+ #include <xmmintrin.h>
+          ^~~~~~~~~~~~~
+compilation terminated.
+CMakeFiles/cmTC_048a8.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_048a8.dir/cpu_sse.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_048a8.dir/cpu_sse.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_048a8/fast' failed
+make: *** [cmTC_048a8/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse.cpp'
+    check option: ' -msse'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_81b38/fast"
+/usr/bin/make -f CMakeFiles/cmTC_81b38.dir/build.make CMakeFiles/cmTC_81b38.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_81b38.dir/cpu_sse.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -msse -std=c++11 -o CMakeFiles/cmTC_81b38.dir/cpu_sse.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-msse'; did you mean '-fdse'?
+CMakeFiles/cmTC_81b38.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_81b38.dir/cpu_sse.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_81b38.dir/cpu_sse.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_81b38/fast' failed
+make: *** [cmTC_81b38/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse2.cpp'
+    check option: ''
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_40cc5/fast"
+/usr/bin/make -f CMakeFiles/cmTC_40cc5.dir/build.make CMakeFiles/cmTC_40cc5.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_40cc5.dir/cpu_sse2.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -std=c++11 -o CMakeFiles/cmTC_40cc5.dir/cpu_sse2.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse2.cpp
+/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse2.cpp:1:10: fatal error: emmintrin.h: No such file or directory
+ #include <emmintrin.h>
+          ^~~~~~~~~~~~~
+compilation terminated.
+CMakeFiles/cmTC_40cc5.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_40cc5.dir/cpu_sse2.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_40cc5.dir/cpu_sse2.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_40cc5/fast' failed
+make: *** [cmTC_40cc5/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse2.cpp'
+    check option: ' -msse2'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_142d1/fast"
+/usr/bin/make -f CMakeFiles/cmTC_142d1.dir/build.make CMakeFiles/cmTC_142d1.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_142d1.dir/cpu_sse2.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -msse2 -std=c++11 -o CMakeFiles/cmTC_142d1.dir/cpu_sse2.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse2.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-msse2'
+CMakeFiles/cmTC_142d1.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_142d1.dir/cpu_sse2.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_142d1.dir/cpu_sse2.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_142d1/fast' failed
+make: *** [cmTC_142d1/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse3.cpp'
+    check option: ''
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_75892/fast"
+/usr/bin/make -f CMakeFiles/cmTC_75892.dir/build.make CMakeFiles/cmTC_75892.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_75892.dir/cpu_sse3.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -std=c++11 -o CMakeFiles/cmTC_75892.dir/cpu_sse3.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse3.cpp
+/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse3.cpp:1:10: fatal error: pmmintrin.h: No such file or directory
+ #include <pmmintrin.h>
+          ^~~~~~~~~~~~~
+compilation terminated.
+CMakeFiles/cmTC_75892.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_75892.dir/cpu_sse3.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_75892.dir/cpu_sse3.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_75892/fast' failed
+make: *** [cmTC_75892/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse3.cpp'
+    check option: ' -msse3'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_2d996/fast"
+/usr/bin/make -f CMakeFiles/cmTC_2d996.dir/build.make CMakeFiles/cmTC_2d996.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_2d996.dir/cpu_sse3.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -msse3 -std=c++11 -o CMakeFiles/cmTC_2d996.dir/cpu_sse3.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse3.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-msse3'
+CMakeFiles/cmTC_2d996.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_2d996.dir/cpu_sse3.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_2d996.dir/cpu_sse3.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_2d996/fast' failed
+make: *** [cmTC_2d996/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_ssse3.cpp'
+    check option: ' -mssse3'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_e6c91/fast"
+/usr/bin/make -f CMakeFiles/cmTC_e6c91.dir/build.make CMakeFiles/cmTC_e6c91.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_e6c91.dir/cpu_ssse3.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mssse3 -std=c++11 -o CMakeFiles/cmTC_e6c91.dir/cpu_ssse3.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_ssse3.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mssse3'
+CMakeFiles/cmTC_e6c91.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_e6c91.dir/cpu_ssse3.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_e6c91.dir/cpu_ssse3.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_e6c91/fast' failed
+make: *** [cmTC_e6c91/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse41.cpp'
+    check option: ' -msse4.1'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_b02b7/fast"
+/usr/bin/make -f CMakeFiles/cmTC_b02b7.dir/build.make CMakeFiles/cmTC_b02b7.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_b02b7.dir/cpu_sse41.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -msse4.1 -std=c++11 -o CMakeFiles/cmTC_b02b7.dir/cpu_sse41.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse41.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-msse4.1'
+CMakeFiles/cmTC_b02b7.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_b02b7.dir/cpu_sse41.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_b02b7.dir/cpu_sse41.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_b02b7/fast' failed
+make: *** [cmTC_b02b7/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_popcnt.cpp'
+    check option: ' -mpopcnt'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_17e26/fast"
+/usr/bin/make -f CMakeFiles/cmTC_17e26.dir/build.make CMakeFiles/cmTC_17e26.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_17e26.dir/cpu_popcnt.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mpopcnt -std=c++11 -o CMakeFiles/cmTC_17e26.dir/cpu_popcnt.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_popcnt.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mpopcnt'
+CMakeFiles/cmTC_17e26.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_17e26.dir/cpu_popcnt.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_17e26.dir/cpu_popcnt.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_17e26/fast' failed
+make: *** [cmTC_17e26/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse42.cpp'
+    check option: ' -msse4.2'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_e7ef5/fast"
+/usr/bin/make -f CMakeFiles/cmTC_e7ef5.dir/build.make CMakeFiles/cmTC_e7ef5.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_e7ef5.dir/cpu_sse42.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -msse4.2 -std=c++11 -o CMakeFiles/cmTC_e7ef5.dir/cpu_sse42.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_sse42.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-msse4.2'
+CMakeFiles/cmTC_e7ef5.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_e7ef5.dir/cpu_sse42.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_e7ef5.dir/cpu_sse42.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_e7ef5/fast' failed
+make: *** [cmTC_e7ef5/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx.cpp'
+    check option: ' -mavx'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_d7ead/fast"
+/usr/bin/make -f CMakeFiles/cmTC_d7ead.dir/build.make CMakeFiles/cmTC_d7ead.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_d7ead.dir/cpu_avx.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mavx -std=c++11 -o CMakeFiles/cmTC_d7ead.dir/cpu_avx.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx'
+CMakeFiles/cmTC_d7ead.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_d7ead.dir/cpu_avx.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_d7ead.dir/cpu_avx.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_d7ead/fast' failed
+make: *** [cmTC_d7ead/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_fp16.cpp'
+    check option: ' -mf16c'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_711cd/fast"
+/usr/bin/make -f CMakeFiles/cmTC_711cd.dir/build.make CMakeFiles/cmTC_711cd.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_711cd.dir/cpu_fp16.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mf16c -std=c++11 -o CMakeFiles/cmTC_711cd.dir/cpu_fp16.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_fp16.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mf16c'
+CMakeFiles/cmTC_711cd.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_711cd.dir/cpu_fp16.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_711cd.dir/cpu_fp16.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_711cd/fast' failed
+make: *** [cmTC_711cd/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx2.cpp'
+    check option: ' -mavx2'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_d9b6f/fast"
+/usr/bin/make -f CMakeFiles/cmTC_d9b6f.dir/build.make CMakeFiles/cmTC_d9b6f.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_d9b6f.dir/cpu_avx2.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mavx2 -std=c++11 -o CMakeFiles/cmTC_d9b6f.dir/cpu_avx2.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx2.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx2'
+CMakeFiles/cmTC_d9b6f.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_d9b6f.dir/cpu_avx2.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_d9b6f.dir/cpu_avx2.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_d9b6f/fast' failed
+make: *** [cmTC_d9b6f/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx'
+    check option: ' -mfma'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_2e0b8/fast"
+/usr/bin/make -f CMakeFiles/cmTC_2e0b8.dir/build.make CMakeFiles/cmTC_2e0b8.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_2e0b8.dir/src.cxx.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mfma -std=c++11 -o CMakeFiles/cmTC_2e0b8.dir/src.cxx.o -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.cxx
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mfma'
+CMakeFiles/cmTC_2e0b8.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_2e0b8.dir/src.cxx.o' failed
+make[1]: *** [CMakeFiles/cmTC_2e0b8.dir/src.cxx.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_2e0b8/fast' failed
+make: *** [cmTC_2e0b8/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx512.cpp'
+    check option: ' -mavx512f'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_6c5ba/fast"
+/usr/bin/make -f CMakeFiles/cmTC_6c5ba.dir/build.make CMakeFiles/cmTC_6c5ba.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_6c5ba.dir/cpu_avx512.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mavx512f -std=c++11 -o CMakeFiles/cmTC_6c5ba.dir/cpu_avx512.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx512.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512f'
+CMakeFiles/cmTC_6c5ba.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_6c5ba.dir/cpu_avx512.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_6c5ba.dir/cpu_avx512.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_6c5ba/fast' failed
+make: *** [cmTC_6c5ba/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx512common.cpp'
+    check option: ' -mavx512f -mavx512cd'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_0d7b7/fast"
+/usr/bin/make -f CMakeFiles/cmTC_0d7b7.dir/build.make CMakeFiles/cmTC_0d7b7.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_0d7b7.dir/cpu_avx512common.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mavx512f -mavx512cd -std=c++11 -o CMakeFiles/cmTC_0d7b7.dir/cpu_avx512common.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx512common.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512f'
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512cd'
+CMakeFiles/cmTC_0d7b7.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_0d7b7.dir/cpu_avx512common.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_0d7b7.dir/cpu_avx512common.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_0d7b7/fast' failed
+make: *** [cmTC_0d7b7/fast] Error 2
+
+===== END =====
+
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx512skx.cpp'
+    check option: ' -mavx512f -mavx512cd -mavx512vl -mavx512bw -mavx512dq'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_0e908/fast"
+/usr/bin/make -f CMakeFiles/cmTC_0e908.dir/build.make CMakeFiles/cmTC_0e908.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_0e908.dir/cpu_avx512skx.cpp.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-g++    -O3 -DNDEBUG -fPIE   -mavx512f -mavx512cd -mavx512vl -mavx512bw -mavx512dq -std=c++11 -o CMakeFiles/cmTC_0e908.dir/cpu_avx512skx.cpp.o -c /workspace/opencv-mobile-4.11.0/cmake/checks/cpu_avx512skx.cpp
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512f'
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512cd'
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512vl'
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512bw'
+aarch64-mix210-linux-g++: error: unrecognized command line option '-mavx512dq'
+CMakeFiles/cmTC_0e908.dir/build.make:65: recipe for target 'CMakeFiles/cmTC_0e908.dir/cpu_avx512skx.cpp.o' failed
+make[1]: *** [CMakeFiles/cmTC_0e908.dir/cpu_avx512skx.cpp.o] Error 1
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Makefile:126: recipe for target 'cmTC_0e908/fast' failed
+make: *** [cmTC_0e908/fast] Error 2
+
+===== END =====
+
+Build output check failed:
+    Regex: 'command[- ]line option .* is valid for .* but not for C'
+    Output line: 'cc1: warning: command line option '-fvisibility-inlines-hidden' is valid for C++/ObjC++ but not for C'
+Compilation failed:
+    source file: '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c'
+    check option: ' -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -pthread -fomit-frame-pointer -ffunction-sections -fdata-sections  -fvisibility=hidden  -fvisibility-inlines-hidden'
+===== BUILD LOG =====
+Change Dir: /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp
+
+Run Build Command:"/usr/bin/make" "cmTC_f5432/fast"
+/usr/bin/make -f CMakeFiles/cmTC_f5432.dir/build.make CMakeFiles/cmTC_f5432.dir/build
+make[1]: Entering directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+Building C object CMakeFiles/cmTC_f5432.dir/src.c.o
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG -fPIE   -fsigned-char -ffast-math -fno-finite-math-only -W -Wall -Wreturn-type -Waddress -Wsequence-point -Wformat -Wformat-security -Wmissing-declarations -Wmissing-prototypes -Wstrict-prototypes -Wundef -Winit-self -Wpointer-arith -Wshadow -Wuninitialized -Wno-comment -Wimplicit-fallthrough=3 -Wno-strict-overflow -fdiagnostics-show-option -pthread -fomit-frame-pointer -ffunction-sections -fdata-sections -fvisibility=hidden -fvisibility-inlines-hidden -o CMakeFiles/cmTC_f5432.dir/src.c.o   -c /workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c
+cc1: warning: command line option '-fvisibility-inlines-hidden' is valid for C++/ObjC++ but not for C
+/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp/src.c:1:0: warning: ignoring #pragma   [-Wunknown-pragmas]
+ #pragma
+ 
+Linking C executable cmTC_f5432
+/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f5432.dir/link.txt --verbose=1
+/opt/linux/x86-arm/aarch64-mix210-linux/bin/aarch64-mix210-linux-gcc   -O3 -DNDEBUG    CMakeFiles/cmTC_f5432.dir/src.c.o  -o cmTC_f5432 
+make[1]: Leaving directory '/workspace/opencv-mobile-4.11.0/build/CMakeFiles/CMakeTmp'
+
+===== END =====
+
