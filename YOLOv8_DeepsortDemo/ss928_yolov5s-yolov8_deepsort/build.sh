@@ -23,7 +23,8 @@ echo "---- Installing project (make install) ----"
 make install
 
 # 返回上一级目录
-popd
+#popd
+cd ..
 
 echo "---- Build and install complete! ----"
 echo "You can find the output files in the 'output/ss928_yolov5/install' directory."
